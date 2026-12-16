@@ -1,11 +1,11 @@
-words = input().split()
-width = 0
-for word in words:
-    if len(word) > width:
-        width = len(word)
-for word in words:
-    if width % 2 == len(word) % 2:
-        print(word.center(width, '_'))
-    else:
-        print(word.center(width - 1, '_'), end='')
-        print('_')
+n = int(input())
+places = {}
+for _ in range(n):
+    items, place = input().split(", ")
+    lat_lon = tuple([float(p) for p in place.split()])
+    places[lat_lon] = places.get(lat_lon, []) + [items]
+for place in places:
+    places[place] = ", ".join(places[place])
+print
+
+

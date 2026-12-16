@@ -4,7 +4,7 @@ target = "Герой_99999"
 i = 0
 for hero, email in superheroes:
     i += 1
-    if hero == target: 
+    if hero == target:
         print(email, f"i = {i}")
         break
 else:

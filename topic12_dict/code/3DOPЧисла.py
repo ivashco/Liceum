@@ -7,7 +7,7 @@ for _ in range(n):
     if int(from_base) == 10:
         numb = int(numb)
     else:
-        numb = int(numb, base=int(from_base))    
+        numb = int(numb, base=int(from_base))
     for to_base in to_bases:
         digits = []
         num = numb
@@ -15,5 +15,5 @@ for _ in range(n):
             num, rem = divmod(num, to_base)
             digits.append(str(rem))
         codes[str(to_base)] = ''.join(reversed(digits))
-    dict_codes.append(codes)    
+    dict_codes.append(codes)
 print(dict_codes)
